@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="SeasonChoice" type="Int">
+            <label>Choose a season</label>
+            <default>0</default>
+            <min>0</min>
+            <max>4</max>
+        </entry>
+        <entry name="UseTime" type="Bool">
+            <label>Time of day</label>
+            <default>true</default>
+        </entry>
+        <entry name="UseWeather" type="Bool">
+            <label>Weather</label>
+            <default>false</default>
+        </entry>
+        <entry name="Coordinates" type="String">
+            <label>Coordinates</label>
+            <default>51.11, 17.04</default>
+        </entry>
+        <entry name="Animate" type="Bool">
+            <label>Play animations</label>
+            <default>true</default>
+        </entry>
+        <entry name="Wildlife" type="Bool">
+            <label>Wildlife</label>
+            <default>true</default>
+        </entry>
+        <entry name="Sound" type="Bool">
+            <label>Crackling fire</label>
+            <default>false</default>
+        </entry>
+        <entry name="Ambient" type="Bool">
+            <label>Ambient sounds</label>
+            <default>false</default>
+        </entry>
+        <entry name="AmbientVolume" type="Int">
+            <label>Ambient volume</label>
+            <default>42</default>
+            <min>0</min>
+            <max>100</max>
+        </entry>
+        <entry name="Volume" type="Int">
+            <label>Volume</label>
+            <default>55</default>
+            <min>0</min>
+            <max>100</max>
+        </entry>
+    </group>
+</kcfg>

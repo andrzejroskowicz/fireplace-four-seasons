@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "pl.local.czteryporyroku",
+        "Name": "Fireplace – Four Seasons",
+        "Name[pl]": "Chatka – cztery pory roku",
+        "Description": "An animated forest cabin with a fireplace, changing seasons, local daylight, wildlife and optional live weather.",
+        "Icon": "weather-few-clouds",
+        "Version": "4.4.0",
+        "License": "MIT",
+        "Authors": [
+            {
+                "Name": "andrzejroskowicz"
+            }
+        ],
+        "Description[pl]": "Wiosna, lato, jesień i zima za oknami. Światło słoneczne i opcjonalna pogoda z Open-Meteo.",
+        "Website": "https://github.com/andrzejroskowicz/fireplace-four-seasons"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}
