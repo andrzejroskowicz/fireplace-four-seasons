@@ -1,12 +1,12 @@
 {
     "KPackageStructure": "Plasma/Wallpaper",
     "KPlugin": {
-        "Id": "pl.local.czteryporyroku",
+        "Id": "fireplace-four-seasons",
         "Name": "Fireplace – Four Seasons",
         "Name[pl]": "Chatka – cztery pory roku",
         "Description": "An animated forest cabin with a fireplace, changing seasons, local daylight, wildlife and optional live weather.",
         "Icon": "weather-few-clouds",
-        "Version": "4.4.0",
+        "Version": "4.4.1",
         "License": "MIT",
         "Authors": [
             {

@@ -1,5 +1,5 @@
 Chatka – cztery pory roku
-Animowana tapeta dla KDE Plasma 6, wersja 4.4.0
+Animowana tapeta dla KDE Plasma 6, wersja 4.4.1
 
 W angielskiej wersji Plasmy nazwa wtyczki to „Fireplace – Four Seasons”. Ustawienia i barometr korzystają z języka interfejsu. Dla języków innych niż polski dostępna jest wersja angielska. Instrukcję po angielsku znajdziesz w README.en.txt.
 
@@ -117,22 +117,22 @@ Po odblokowaniu ekranu lub wybudzeniu tapeta sprawdza pogodę ponownie. Bliskie 
 Wymagania i pliki
 Potrzebne są KDE Plasma 6, akceleracja grafiki Qt Quick i Qt Multimedia z obsługą VP9 oraz Opus. Animowane wnętrze działa w pętli 40 sekund.
 
-Aktualizacja ze starszej wersji
-Jeśli w poprzedniej wersji przełącznik „Pory roku” był wyłączony, wybierz „Zima”, aby zachować zimowy krajobraz przez cały rok.
-Jeśli tapeta była włączona podczas aktualizacji, Plasma może nadal wyświetlać poprzedni widok. Wybierz na chwilę inny typ tapety i kliknij „Zastosuj”. Wróć do „Chatka – cztery pory roku” i ponownie kliknij „Zastosuj”. Możesz też zaczekać do następnego logowania.
+Instalacja przez skopiowanie folderu
+Rozpakuj fireplace-four-seasons-4.4.1.zip. Skopiuj cały folder fireplace-four-seasons do ~/.local/share/plasma/wallpapers/. Jeśli katalog wallpapers nie istnieje, utwórz go. W Dolphinie skrót Ctrl+H pokazuje ukryte katalogi. Po skopiowaniu sprawdź, czy istnieje plik ~/.local/share/plasma/wallpapers/fireplace-four-seasons/metadata.json.
 
-Aby ręcznie zaktualizować wtyczkę na innym komputerze, w katalogu z archiwum uruchom
+Zmiana z wersji 4.4.0 lub starszej
+Identyfikator zmienił się z pl.local.czteryporyroku na fireplace-four-seasons. Zainstaluj tę wersję jako nową wtyczkę. Obie mają tę samą nazwę na liście, ale Plasma przechowuje ich ustawienia osobno.
 
-kpackagetool6 --type Plasma/Wallpaper --upgrade ./fireplace-four-seasons-4.4.0.zip
+Instalacja w terminalu
+Zamiast kopiowania folderu możesz otworzyć terminal w katalogu z pobranym archiwum i uruchomić
 
-Pierwsza instalacja
-W katalogu z archiwum uruchom
+kpackagetool6 --type Plasma/Wallpaper --install ./fireplace-four-seasons-4.4.1.zip
 
-kpackagetool6 --type Plasma/Wallpaper --install ./fireplace-four-seasons-4.4.0.zip
+Przy kolejnych aktualizacjach wtyczki z identyfikatorem fireplace-four-seasons użyj opcji --upgrade zamiast --install. Jeśli Plasma nadal wyświetla poprzedni widok, wybierz na chwilę inny typ tapety i wróć do Chatki albo zaloguj się ponownie.
 
 Aby usunąć wtyczkę, wybierz wcześniej inną tapetę i wykonaj
 
-kpackagetool6 --type Plasma/Wallpaper --remove pl.local.czteryporyroku
+kpackagetool6 --type Plasma/Wallpaper --remove fireplace-four-seasons
 
 Źródła
 Położenie Księżyca opiera się na skróconych szeregach okresowych z Astronomical Algorithms Jeana Meeusa. Obliczenia wschodu i zachodu uwzględniają paralaksę, promień kątowy tarczy i refrakcję. W teście 23 wschodów i zachodów we Wrocławiu, Nowym Jorku, Singapurze i Sydney maksymalna różnica względem godzin USNO podawanych z dokładnością do minuty wyniosła około 30 sekund. Sprawdzono także dwie doby w Tromsø bez przekroczenia horyzontu.

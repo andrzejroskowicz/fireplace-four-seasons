@@ -18,7 +18,7 @@ from PySide6.QtQuick import QQuickWindow
 from PySide6.QtGui import QGuiApplication
 from PySide6.QtQml import QQmlApplicationEngine
 
-plugin = Path(sys.argv[1] if len(sys.argv)>1 else "pl.local.czteryporyroku").resolve()
+plugin = Path(sys.argv[1] if len(sys.argv)>1 else "fireplace-four-seasons").resolve()
 kde = not os.getenv("NO_KDE")
 hits = []
 release = threading.Event()

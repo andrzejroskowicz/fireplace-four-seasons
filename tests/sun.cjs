@@ -2,7 +2,7 @@
 const assert = require("node:assert/strict")
 const fs = require("node:fs")
 const vm = require("node:vm")
-const root = process.argv[2] || "pl.local.czteryporyroku"
+const root = process.argv[2] || "fireplace-four-seasons"
 const sky = {}
 vm.runInNewContext(fs.readFileSync(root + "/contents/ui/Sky.js", "utf8"), sky)
 function arc(lat,lon,month,year=2026) {

@@ -1,5 +1,5 @@
 Fireplace – Four Seasons
-Animated wallpaper for KDE Plasma 6 · 4.4.0
+Animated wallpaper for KDE Plasma 6 · 4.4.1
 
 Getting started
 
@@ -41,17 +41,21 @@ Look for a pumpkin from October 30 to November 1, a Christmas tree on December 2
 
 Installation and removal
 
-Install the plugin from the directory containing the package.
+Extract fireplace-four-seasons-4.4.1.zip and copy the entire fireplace-four-seasons folder into ~/.local/share/plasma/wallpapers/. Create the parent directory if needed. The final path should be ~/.local/share/plasma/wallpapers/fireplace-four-seasons/metadata.json.
 
-kpackagetool6 --type Plasma/Wallpaper --install ./fireplace-four-seasons-4.4.0.zip
+If you used 4.4.0 or earlier, install this version as a new wallpaper. The ID changed from pl.local.czteryporyroku to fireplace-four-seasons. Both versions have the same display name and separate settings.
 
-For an existing installation use the upgrade command.
+Alternatively, keep the ZIP intact and run this command in the download folder.
 
-kpackagetool6 --type Plasma/Wallpaper --upgrade ./fireplace-four-seasons-4.4.0.zip
+kpackagetool6 --type Plasma/Wallpaper --install ./fireplace-four-seasons-4.4.1.zip
+
+For updates to an existing installation with the new ID, use the upgrade command.
+
+kpackagetool6 --type Plasma/Wallpaper --upgrade ./fireplace-four-seasons-4.4.1.zip
 
 Select another wallpaper and switch back to reload the plugin, or sign out and back in. To remove it, switch to another wallpaper first.
 
-kpackagetool6 --type Plasma/Wallpaper --remove pl.local.czteryporyroku
+kpackagetool6 --type Plasma/Wallpaper --remove fireplace-four-seasons
 
 Credits and data
 

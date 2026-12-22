@@ -6,7 +6,7 @@ from PySide6.QtCore import QObject, QUrl
 from PySide6.QtQml import QQmlApplicationEngine
 from PySide6.QtQuick import QQuickItem
 app=QGuiApplication([])
-root=Path(sys.argv[1] if len(sys.argv)>1 else 'pl.local.czteryporyroku').resolve()
+root=Path(sys.argv[1] if len(sys.argv)>1 else 'fireplace-four-seasons').resolve()
 pl=os.environ.get('EXPECT_LANGUAGE','en')=='pl'
 ui=root/'contents/ui'
 xml=ET.parse(root/'contents/config/main.xml')
