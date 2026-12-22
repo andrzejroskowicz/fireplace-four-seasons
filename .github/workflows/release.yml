@@ -1,0 +1,38 @@
+name: Publish Fireplace 4.4.0
+'on':
+  push:
+    tags: ['v4.4.0']
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Verify the version and build the Plasma wallpaper
+        run: |
+          set -eu
+          version=$(jq -er '.KPlugin.Version' pl.local.czteryporyroku/metadata.json)
+          test "v$version" = "$GITHUB_REF_NAME"
+          node tests/sun.cjs
+          python3 tools/package.py
+          cp docs/logo.png outputs/fireplace-four-seasons-logo.png
+          cd outputs
+          sha256sum "fireplace-four-seasons-$version.zip" fireplace-four-seasons-logo.png > SHA256SUMS
+      - name: Publish the plugin, logo and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "Fireplace – Four Seasons 4.4.0" \
+            --notes-file docs/4.4.0.md \
+            outputs/fireplace-four-seasons-4.4.0.zip \
+            outputs/fireplace-four-seasons-logo.png \
+            outputs/SHA256SUMS

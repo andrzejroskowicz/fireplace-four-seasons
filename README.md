@@ -1,3 +1,5 @@
+<img src="docs/logo.png" alt="" width="112" align="right">
+
 # Fireplace – Four Seasons
 
 A KDE Plasma 6 wallpaper with a fire in a stone hearth and two windows looking out over a forest valley. Watch the sun rise on the left, follow the seasons, or keep the fire burning on a snowy evening all year.
@@ -16,14 +18,20 @@ The screenshots use simulated weather. The wallpaper supports 16:9 and 16:10 dis
 
 You need Qt Quick with hardware acceleration, Qt Multimedia with VP9 and Opus playback, and `kpackagetool6`. Qt Positioning is optional.
 
-From a checkout, run these commands at the repository root.
+[Download the ready-to-install ZIP for Plasma 6](https://github.com/andrzejroskowicz/fireplace-four-seasons/releases/download/v4.4.0/fireplace-four-seasons-4.4.0.zip). Open a terminal in your download folder and run
+
+```sh
+kpackagetool6 --type Plasma/Wallpaper --install ./fireplace-four-seasons-4.4.0.zip
+```
+
+To build from source instead, run these commands at the repository root.
 
 ```sh
 python3 tools/package.py
 kpackagetool6 --type Plasma/Wallpaper --install ./outputs/fireplace-four-seasons-4.4.0.zip
 ```
 
-If you already downloaded the packaged ZIP, run only the second command with the path to your ZIP. For an update, replace `--install` with `--upgrade`. The plugin keeps the original ID `pl.local.czteryporyroku` so existing installations retain their settings.
+For an update, replace `--install` with `--upgrade`. The plugin keeps the original ID `pl.local.czteryporyroku` so existing installations retain their settings.
 
 Right-click the desktop, open **Desktop and Wallpaper Settings** and select **Fireplace – Four Seasons** under **Wallpaper type**. In Polish, look for **Chatka – cztery pory roku**. Click **Apply**. After an upgrade, switch to another wallpaper and back or sign in again.
 
