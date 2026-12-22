@@ -1,13 +1,18 @@
 name: Publish Fireplace 4.4.0
-'on':
+on:
+  workflow_dispatch:
   push:
-    tags: ['v4.4.0']
+    branches: [main]
+    paths: ['.github/workflows/release.yml']
+
+concurrency: release-v4.4.0
 
 permissions:
   contents: read
 
 jobs:
   publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.before == '3c0550b079eb9b8853737e9112b3bab922b8d444'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -15,12 +20,14 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
+          ref: v4.4.0
           persist-credentials: false
       - name: Verify the version and build the Plasma wallpaper
         run: |
           set -eu
           version=$(jq -er '.KPlugin.Version' pl.local.czteryporyroku/metadata.json)
-          test "v$version" = "$GITHUB_REF_NAME"
+          test "$version" = '4.4.0'
+          test "$(git rev-parse HEAD)" = '3c0550b079eb9b8853737e9112b3bab922b8d444'
           node tests/sun.cjs
           python3 tools/package.py
           cp docs/logo.png outputs/fireplace-four-seasons-logo.png
@@ -30,7 +37,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" --verify-tag \
+          gh release create v4.4.0 --verify-tag \
             --title "Fireplace – Four Seasons 4.4.0" \
             --notes-file docs/4.4.0.md \
             outputs/fireplace-four-seasons-4.4.0.zip \
